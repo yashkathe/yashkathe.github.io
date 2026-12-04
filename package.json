@@ -2,7 +2,6 @@
     "name": "yash-kathe-portfolio-website",
     "private": true,
     "version": "0.0.0",
-    "homepage": "https://yashkathe.github.io/",
     "type": "module",
     "scripts": {
         "dev": "vite",
@@ -13,23 +12,10 @@
         "deploy": "gh-pages -d dist"
     },
     "dependencies": {
-        "@emailjs/browser": "^3.10.0",
-        "@react-three/drei": "^9.56.28",
-        "@react-three/fiber": "^8.11.5",
-        "@react-three/postprocessing": "^2.7.0",
-        "emailjs-com": "^3.2.0",
-        "framer-motion": "^10.16.0",
-        "prop-types": "^15.8.1",
         "react": "^18.2.0",
-        "react-dom": "^18.2.0",
-        "react-router-dom": "^6.15.0",
-        "react-simple-typewriter": "^5.0.1",
-        "react-toastify": "^10.0.6",
-        "three": "^0.150.1"
+        "react-dom": "^18.2.0"
     },
     "devDependencies": {
-        "@types/react": "^18.2.15",
-        "@types/react-dom": "^18.2.7",
         "@vitejs/plugin-react": "^4.0.3",
         "eslint": "^8.45.0",
         "eslint-plugin-react": "^7.32.2",

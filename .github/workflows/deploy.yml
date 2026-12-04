@@ -28,15 +28,11 @@ jobs:
           node-version: 18
           cache: npm
 
-      - name: Install deps
+      - name: Install dependencies
         run: npm ci
 
       - name: Build
         run: npm run build
-        env:
-          VITE_API_EMAILJS_TEMPLATE: ${{ secrets.VITE_API_EMAILJS_TEMPLATE }}
-          VITE_API_EMAILJS_SERVICE: ${{ secrets.VITE_API_EMAILJS_SERVICE }}
-          VITE_API_EMAILJS_KEY: ${{ secrets.VITE_API_EMAILJS_KEY }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

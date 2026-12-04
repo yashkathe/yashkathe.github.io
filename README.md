@@ -1,8 +1,16 @@
-# React + Vite
+# yashkathe.dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React and Vite landing page for yashkathe.dev. It lets visitors know the site is no longer updated and points them to photos.yashkathe.dev.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+npm install
+npm run dev
+```
+
+## Build and deploy
+
+Run `npm run build` to create the production site in `dist/`. The GitHub Pages workflow builds and deploys that directory when changes are pushed to `main`.
+
+The existing `preview`, `lint`, and `deploy` scripts are also kept in `package.json`.

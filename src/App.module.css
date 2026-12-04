@@ -1,3 +1,80 @@
-.main{
-    margin-top: 10vh;
+.page {
+	min-height: 100svh;
+	display: grid;
+	place-items: center;
+	padding: 28px;
+	background: #262624;
+	color: #e2e1dc;
+}
+
+.content {
+	width: 45vw;
+	padding: 36px;
+	border: 2px solid #50504b;
+	background: #2d2d2b;
+	box-shadow: 4px 4px 0 #1e1e1d;
+}
+
+.content h1 {
+	margin: 0;
+	font-family: "Courier New", monospace;
+	font-size: clamp(28px, 6vw, 40px);
+	font-weight: 700;
+	letter-spacing: -0.06em;
+	line-height: 1.2;
+}
+
+.message {
+	margin: 18px 0;
+	color: #b4b3ad;
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+.link {
+	font-family: "Courier New", monospace;
+	font-size: 14px;
+	text-underline-offset: 3px;
+}
+
+.redirect {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 36px;
+	color: #b4b3ad;
+	font-family: "Courier New", monospace;
+	font-size: 12px;
+}
+
+.redirect p { margin: 0; }
+
+.progress {
+	width: 24px;
+	height: 24px;
+	flex: none;
+	transform: rotate(-90deg);
+}
+
+.track,
+.fill {
+	fill: none;
+	stroke-width: 4;
+}
+
+.track { stroke: #555550; }
+
+.fill {
+	stroke: #d0cfc9;
+	stroke-dasharray: 94.25;
+	stroke-dashoffset: 94.25;
+	animation: complete 5s steps(50, end) forwards;
+}
+
+@keyframes complete {
+	to { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.fill { animation-timing-function: linear; }
 }
