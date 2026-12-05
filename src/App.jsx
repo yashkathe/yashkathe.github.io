@@ -17,7 +17,7 @@ function App() {
 			<div className={styles.content}>
 				<h1>I stopped maintaining this website</h1>
 				<p className={styles.message}>
-					Maybe you can look at my photogrpahy?!
+					Maybe you can look at my photography?!
 				</p>
 				<a className={styles.link} href={photoSite}>
 					photos.yashkathe.dev ↗
@@ -27,7 +27,9 @@ function App() {
 						<circle className={styles.track} cx="18" cy="18" r="15" />
 						<circle className={styles.fill} cx="18" cy="18" r="15" />
 					</svg>
-					<p>Redirecting to photos.yashkathe.dev</p>
+					<p>
+						Redirecting to <a href={photoSite}>photos.yashkathe.dev</a>
+					</p>
 				</div>
 			</div>
 		</main>

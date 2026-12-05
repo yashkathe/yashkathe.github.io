@@ -9,8 +9,10 @@ html {
 
 body {
 	margin: 0;
-	font-family: system-ui, sans-serif;
+	font-family: Georgia, "Times New Roman", serif;
 	-webkit-font-smoothing: antialiased;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
 }
 
 a { color: inherit; }

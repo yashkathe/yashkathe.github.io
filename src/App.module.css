@@ -8,8 +8,8 @@
 }
 
 .content {
-	width: 45vw;
-	padding: 36px;
+	width: min(100%, 540px);
+	padding: clamp(24px, 6vw, 36px);
 	border: 2px solid #50504b;
 	background: #2d2d2b;
 	box-shadow: 4px 4px 0 #1e1e1d;
@@ -17,10 +17,9 @@
 
 .content h1 {
 	margin: 0;
-	font-family: "Courier New", monospace;
 	font-size: clamp(28px, 6vw, 40px);
-	font-weight: 700;
-	letter-spacing: -0.06em;
+	font-weight: 400;
+	letter-spacing: -0.03em;
 	line-height: 1.2;
 }
 
@@ -32,7 +31,6 @@
 }
 
 .link {
-	font-family: "Courier New", monospace;
 	font-size: 14px;
 	text-underline-offset: 3px;
 }
@@ -43,11 +41,11 @@
 	gap: 12px;
 	margin-top: 36px;
 	color: #b4b3ad;
-	font-family: "Courier New", monospace;
 	font-size: 12px;
 }
 
 .redirect p { margin: 0; }
+.redirect p a { overflow-wrap: anywhere; }
 
 .progress {
 	width: 24px;
@@ -77,4 +75,14 @@
 
 @media (prefers-reduced-motion: reduce) {
 	.fill { animation-timing-function: linear; }
+}
+
+@media (max-width: 480px) {
+	.page { padding: 16px; }
+	.content h1 { font-size: clamp(24px, 8vw, 34px); }
+	.redirect {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 8px;
+	}
 }
