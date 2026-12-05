@@ -17,7 +17,7 @@ function App() {
 			<div className={styles.content}>
 				<h1>I stopped maintaining this website</h1>
 				<p className={styles.message}>
-					Maybe you can look at my photography?!
+					Maybe you could look at my photography?!
 				</p>
 				<a className={styles.link} href={photoSite}>
 					photos.yashkathe.dev ↗
